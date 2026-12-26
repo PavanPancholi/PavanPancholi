@@ -1,9 +1,11 @@
 # Hi, I'm Pavan Pancholi
 
-I'm an undergraduate in Bioinformatics & Computational Biology at UMBC. My projects are about software
-for health and biology data: web platforms, fast data tools and machine learning.
+I'm an undergraduate in Bioinformatics & Computational Biology at UMBC, graduating in 2028. My projects are
+about software for health and biology data: web platforms, fast data tools and machine learning.
 
 **I'm looking for a summer 2027 internship in software engineering, machine learning or AI.**
+
+[LinkedIn](https://www.linkedin.com/in/pavan-pancholi-9a352b2b3/) · [pavanp2@umbc.edu](mailto:pavanp2@umbc.edu)
 
 ## Featured projects
 
